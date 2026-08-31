@@ -22,4 +22,4 @@ This answer and the published policy must be reviewed before every release. Upda
 
 ## Contact
 
-Ahmed Alemadi — [ahmed123alemadi@gmail.com](mailto:ahmed123alemadi@gmail.com)
+Operated by Med Admin — [Support & Data Choices](https://pythonbreaker974.github.io/med-admin-legal/support.html)
