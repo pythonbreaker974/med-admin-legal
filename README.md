@@ -16,7 +16,7 @@ For the implementation reviewed on August 31, 2026, the recommended App Store Co
 
 > No, we do not collect data from this app.
 
-Medication records are stored locally, label recognition is performed on-device with Apple Vision, notifications are scheduled locally through iOS, and the App contains no accounts, analytics, advertising, tracking, or developer-operated backend.
+The optional preferred name and medication records are stored locally, label recognition is performed on-device with Apple Vision, notifications are scheduled locally through iOS, and the App contains no accounts, analytics, advertising, tracking, or developer-operated backend.
 
 This answer and the published policy must be reviewed before every release. Update both before adding any off-device transmission, including accounts, cloud backup or sync managed by the developer, analytics, crash reporting that retains identifiers or user content, provider connections, remote label scanning, or advertising.
 
