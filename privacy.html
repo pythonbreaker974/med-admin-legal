@@ -32,7 +32,7 @@
         <h2>Privacy at a glance</h2>
         <ul class="check-list">
           <li>No Med Admin account is required.</li>
-          <li>Your optional preferred name, medication records, and dose history stay in the app's local storage on your device.</li>
+          <li>Your optional preferred name, medication records, dose history, appointments, and private health-journal entries stay in the app's local storage on your device.</li>
           <li>Prescription-label text recognition runs on your device.</li>
           <li>Optional Apple Watch transfer uses Apple's device-to-device WatchConnectivity service; Med Admin does not receive the data.</li>
           <li>The current app has no developer-operated server, advertising, analytics, or tracking.</li>
@@ -52,6 +52,8 @@
         <li>Whether a scheduled dose was marked taken or skipped and the time it was recorded</li>
         <li>As-needed medication records, patient-entered supply estimates, refill entries, and a low-supply level you choose</li>
         <li>A home time zone, a selected travel time zone, and the travel-display method you choose</li>
+        <li>Care appointment titles, providers or places, dates, times, private notes, and reminder preferences</li>
+        <li>Symptoms, optional pain intensity and mood, measurements and units, injection medicines and sites, related timestamps, and private notes that you choose to enter</li>
         <li>Reminder, pause, archive, and other App preferences</li>
       </ul>
       <p>This information is saved locally within the App's storage on your device. The current version does not transmit it to us, does not provide accounts, and does not use a developer-operated cloud for cross-device syncing. If you use the optional Apple Watch companion, the limited next-dose information described below is transferred directly between your paired Apple devices.</p>
@@ -68,14 +70,14 @@
       <p>Text recognition can be wrong. You must compare every suggested field and every calculated reminder time with the original prescription label before saving.</p>
 
       <h2>4. Notifications</h2>
-      <p>If you grant permission, Med Admin schedules notifications locally through iOS. Notification text is intentionally generic and does not include the medication name or dose on the lock screen. Apple and your device handle delivery under your system settings. We do not receive a copy of your notification schedule or delivery history.</p>
+      <p>If you grant permission, Med Admin schedules medication and optional appointment notifications locally through iOS. Notification text is intentionally generic. Medication reminders do not include the medication name or dose; appointment reminders do not include the appointment title, provider, place, notes, or health details. Apple and your device handle delivery under your system settings. We do not receive a copy of your notification schedule or delivery history.</p>
 
       <h2>5. Apple Watch companion</h2>
       <p>If you install and use the optional Apple Watch companion, the App uses Apple's WatchConnectivity service to send the next scheduled dose from your iPhone to your paired Watch. This can include the patient-entered medication name, strength, instructions, special instruction, scheduled time, and internal record identifiers. The preferred profile name, prescriber, pharmacy, and diagnosis are not sent to the Watch.</p>
       <p>When you tap Taken, Skip, or Snooze on the Watch, that action and the related record identifiers are sent back to the paired iPhone and added to the local App history. The Watch may retain the current dose temporarily so it remains visible when the iPhone is not reachable. This transfer is handled by Apple between your paired devices; it is not sent to Med Admin or a developer-operated server.</p>
 
       <h2>6. PDF reports and sharing</h2>
-      <p>You can ask the App to create a medication report as a PDF on your device. The report can contain medication information, schedules, supply estimates, and dose history. The App opens the iOS share sheet only after you request an export. You choose whether and where to send or save the file. A selected sharing service, recipient, Files location, printer, or other destination will handle the report under its own privacy terms. Med Admin does not receive a copy.</p>
+      <p>You can ask the App to create a medication report or a combined health-journal report as a PDF on your device. Depending on the date range and sections you select, a report can contain medication information, schedules, supply estimates, dose history, appointments, symptoms, pain, mood, measurements, injection-site history, timestamps, and notes. The App opens the iOS share sheet only after you request an export. You choose whether and where to send or save the file. A selected sharing service, recipient, Files location, printer, or other destination will handle the report under its own privacy terms. Med Admin does not receive a copy.</p>
 
       <h2>7. Information we do not collect from the App</h2>
       <p>The current App does not send personal data to us. It does not contain developer-operated accounts, cloud sync, third-party advertising, analytics, tracking SDKs, or data-broker integrations. It does not request your location, contacts, microphone, or HealthKit data.</p>
@@ -95,7 +97,7 @@
       <p>We do not sell personal information. We do not use medication or health information for advertising, marketing profiles, or data brokerage. Because App records are not transmitted to us, we cannot disclose or share those records. You control any PDF report you export through the iOS share sheet. Information you voluntarily post in a public technical support request is visible according to GitHub's service settings.</p>
 
       <h2>12. Retention, correction, and deletion</h2>
-      <p>Your preferred name and medication entries remain on your device until you change or remove them or uninstall the App. Removing a medication may leave its existing administration history visible so your past log remains understandable. To delete all App-held information, delete Med Admin from the device; you may also need to manage any device backups through Apple or your computer.</p>
+      <p>Your preferred name, medication entries, appointments, and private health-journal entries remain on your device until you change or remove them or uninstall the App. Removing a medication may leave its existing administration or injection-site history visible so your past log remains understandable. Appointment and health-journal records have their own remove controls. To delete all App-held information, delete Med Admin from the device; you may also need to manage any device backups through Apple or your computer.</p>
       <p>Because the current App has no account or developer server, we cannot view, correct, or remotely delete the information stored inside your App. You can create a local PDF report yourself from the App. See <a href="support.html#privacy-choices">Support &amp; Data Choices</a> for practical steps.</p>
 
       <h2>13. Security</h2>
