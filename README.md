@@ -2,13 +2,17 @@
 
 Public legal and support pages for the Med Admin Android, iPhone, iPad, and optional Apple Watch application.
 
-## App-store URLs
+## App and support links
 
-- Privacy Policy: `https://pythonbreaker974.github.io/med-admin-legal/privacy.html`
-- Support URL: `https://pythonbreaker974.github.io/med-admin-legal/support.html`
-- Terms of Use: `https://pythonbreaker974.github.io/med-admin-legal/terms.html`
-- Medical Disclaimer: `https://pythonbreaker974.github.io/med-admin-legal/medical-disclaimer.html`
-- Optional User Privacy Choices URL: `https://pythonbreaker974.github.io/med-admin-legal/support.html#privacy-choices`
+[Med Admin on the App Store](https://apps.apple.com/qa/app/med-admin/id6806922363) · [Website](https://pythonbreaker974.github.io/med-admin-legal/)
+
+| Live page | Source |
+| --- | --- |
+| [Privacy policy](https://pythonbreaker974.github.io/med-admin-legal/privacy.html) | [privacy.html](./privacy.html) |
+| [Support](https://pythonbreaker974.github.io/med-admin-legal/support.html) | [support.html](./support.html) |
+| [Privacy choices](https://pythonbreaker974.github.io/med-admin-legal/support.html#privacy-choices) | [support.html](./support.html) |
+| [Terms of use](https://pythonbreaker974.github.io/med-admin-legal/terms.html) | [terms.html](./terms.html) |
+| [Medical disclaimer](https://pythonbreaker974.github.io/med-admin-legal/medical-disclaimer.html) | [medical-disclaimer.html](./medical-disclaimer.html) |
 
 ## Current privacy disclosures
 
